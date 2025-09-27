@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Panel Jasteb</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <img src="hack.jpg" alt="Foto Profil" class="bulat" />
+   <div id="step1">
+  <h2>Masukkan Sandi</h2>
+  <input type="password" id="passwordInput" placeholder="Sandi..." />
+  <button onclick="goToStep2()">Lanjut</button>
+  <p id="errorMsg" style="color:red; display:none;">Sandi salah!</p>
+</div>
+
+   <div id="step2" style="display:none;">
+  <h2>Masukkan Email</h2>
+  <input type="email" id="emailInput" placeholder="Email..." />
+  <button onclick="goToStep3()">Start</button>
+  <p id="emailError" style="color:red; display:none;">Email harus pakai @gmail.com</p>
+</div>
+
+    <div id="step3" style="display:none;">
+      <h2>Sukses!</h2>
+      <p>Pilih jumlah akun yang ingin ditampilkan:</p>
+      <select id="tableSelect" onchange="showTables()">
+        <option value="">-- Pilih Jumlah --</option>
+        <option value="50">50 Table</option>
+        <option value="100">100 Table</option>
+        <option value="200">200 Table</option>
+      </select>
+      <div id="tableContainer"></div>
+    </div>
+
+<div id="step3" style="display:none;">
+  <h2>Sukses!</h2>
+  <p>Pilih jumlah akun yang ingin ditampilkan:</p>
+  <select id="tableSelect" onchange="showTables()">
+    <option value="">-- Pilih Jumlah --</option>
+    <option value="50">50 Table</option>
+    <option value="100">100 Table</option>
+    <option value="200">200 Table</option>
+  </select>
+
+  <div id="tableContainer"></div>
+
+  <!-- Tombol kembali, awalnya disembunyikan -->
+  <button id="backHomeBtn" onclick="goToHome()" style="display:none; margin-top:20px;">
+    Kembali ke Beranda
+  </button>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
